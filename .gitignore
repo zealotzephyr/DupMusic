@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local scan cache
+*.db
+*.db-*
+
+.env
+.env.*
+*.log
